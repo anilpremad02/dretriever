@@ -1,0 +1,140 @@
+[
+    { "id":1,
+     "name": "Hourly bookings",
+     "title": "Book for up to 3 hours, pick your time.",
+     "image":"./watch.webp",
+     "description": "Book a Dretriever Pro for 30 minutes, 1 hour, 1.5, 2, or 3 hours. Stack any tasks you want into a single visit - dishes, dusting, mopping, a bathroom reset - all in one booking. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+    { "id":1,
+     "name": "Bathroom Cleaning",
+     "title": "",
+     "image":"./bathroom.webp",
+     "description": "Surface clean of toilet, basin, fixtures, tiles, and floor. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+    { "id":1,
+     "name": "Fridge Cleaning",
+     "title": "",
+     "image":"./frige.webp",
+     "description": "Surface clean of fridge interior shelves, drawers, and exterior front. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+    { "id":1,
+     "name": "Packing or Unpacking",
+     "title": "",
+     "image":"./packing.webp",
+     "description": "Pack up or unpack clothes, books, groceries, and household items. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+    { "id":1,
+     "name": "Utensils",
+     "title": "We'll do the dishes.",
+     "image":"./utensils.webp",
+     "description": "Washing and drying of used kitchen utensils and dishes. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Kitchen Prep",
+     "title": "",
+     "image":"./kichen.webp",
+     "description": "Washing, chopping, and prepping ingredients before you cook. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+   { "id":1,
+     "name": "Dusting & Wiping",
+     "title": "",
+     "image":"./dusting.webp",
+     "description": "Dry dusting of furniture, shelves, and reachable surfaces. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Sweeping & Mopping",
+     "title": "",
+     "image":"./sweeping.webp",
+     "description": "Floor sweeping and mopping for the required rooms. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Pre-Party Express Clean",
+     "title": "",
+     "image":"./pre-party.webp",
+     "description": "Full-home express clean to get your place guest-ready. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Complete Wardrobe Cleaning",
+     "title": "Clean wardrobes. Perfect wardrobes for everyday use.",
+     "image":"./wardrobe.webp",
+     "description": "Full interior + exterior clean of your wardrobe. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+  
+     { "id":1,
+     "name": "After-Party Express Clean",
+     "title": "",
+     "image":"./after-party.webp",
+     "description": "Full-home reset after a gathering - floor spills, kitchen reset, trash. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Ironing & Folding",
+     "title": "Wrinkles? Not on our watch.",
+     "image":"./ironing.webp",
+     "description": "Ironing and neat folding of your daily-wear clothes. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Window Cleaning",
+     "title": "Clear glass. Clean views. Flawless finish. Every single time.",
+     "image":"./window.webp",
+     "description": "Surface cleaning of window mesh, sills, and interior tracks. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Laundry",
+     "title": "",
+     "image":"./laundary.webp",
+     "description": "Machine wash your clothes with your preferred detergent. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Kitchen Cleaning",
+     "title": "",
+     "image":"./kitchen cleaning.webp",
+     "description": "Surface clean of counters, cabinet exteriors, stove, and sink. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Balcony Cleaning",
+     "title": "",
+     "image":"./balcony.webp",
+     "description": "Sweep, mop, and wipe your balcony floors and rails. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+     { "id":1,
+     "name": "Fan Cleaning",
+     "title": "Done right. Handled safely. Cleaned thoroughly.",
+     "image":"./fan.webp",
+     "description": "Dust removal and wiping of ceiling fan blades and exterior. Book a trained Dretriever Pro in the app on your schedule."
+
+    },
+    { "id":1,
+     "name": "Kitchen Cabinet Cleaning",
+     "title": "Cabinet refresh. Your kitchen cabinets, thoroughly cleaned.",
+     "image":"./cabinate.webp",
+     "description": "Interior + exterior clean of your kitchen cabinets. Book a trained Dretriever Pro in the app on your schedule."
+},
+   { "id":1,
+     "name": "Plant Care",
+     "title": "",
+     "image":"./plant care.webp",
+     "description": "Watering, basic cleanup, and tidying for indoor and balcony plants. Tools carried by the Pro. Book a trained Dretriever Pro in the app on your schedule."
+},
+   { "id":1,
+     "name": "Car Surface Cleaning",
+     "title": "",
+     "image":"./car.webp",
+     "description": "Exterior surface wash and interior wipe-down for one car. 30 or 60 minutes. Book a trained Dretriever Pro in the app on your schedule."
+}
+]
