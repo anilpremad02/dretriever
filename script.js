@@ -1,6 +1,6 @@
 
 const grid = document.getElementById("serviceGrid");
-const dialog = document.getElementById("serviceDialog");
+
 
 async function loadServices() {
   try {
@@ -9,31 +9,12 @@ async function loadServices() {
     const services = await res.json();
 
     grid.innerHTML = services
-      .map(
-        (s, i) => `
-      <button class="service" data-index="${i}">
+      .map(s => `<a class="service" href="service.html?id=${s.id}">
         <div class="service__img">
         <img src="${encodeURI(s.image)}" alt="${s.name}" loading="lazy">
-      </div>
-        <span>${s.short || s.name}</span>
-      </button>`,
-      )
-      .join("");
+        </div/>
+        <span>${s.short || s.name}</span></a>`).join('');
 
-    
-    grid.addEventListener("click", (e) => {
-      const card = e.target.closest(".service");
-      if (!card) return;
-      const s = services[card.dataset.index];
-      const img = document.getElementById("dImg");
-      img.hidden =false;
-      img.src = encodeURI(s.image);
-      img.alt = s.name;
-       document.getElementById("dName").textContent = s.name;
-      document.getElementById("dTitle").textContent = s.title;
-      document.getElementById("dDesc").textContent = s.description;
-      dialog.showModal();
-    });
   } catch (err) {
     grid.innerHTML =
       "<p>Could not load services. Open the site with Live Server (not by double-clicking the file).</p>";
@@ -43,11 +24,6 @@ async function loadServices() {
 loadServices();
 
 
-dialog.querySelector(".dialog__close").onclick = () => dialog.close();
-dialog.addEventListener("click", (e) => {
-  if (e.target === dialog) dialog.close();
-});
-dialog.querySelector(".dialog__btn").onclick = () => dialog.close();
 
 
 const faqs = [
