@@ -10,10 +10,12 @@ async function loadServices() {
 
     grid.innerHTML = services
       .map(
-        (s) => `
-      <button class="service" data-id="${s.id}">
-        <div class="service__icon"><i class="bi bi-${s.icon}"></i></div>
-        <span>${s.short}</span>
+        (s, i) => `
+      <button class="service" data-index="${i}">
+        <div class="service__img">
+        <img src="${encodeURI(s.image)}" alt="${s.name}" loading="lazy">
+      </div>
+        <span>${s.short || s.name}</span>
       </button>`,
       )
       .join("");
@@ -22,9 +24,12 @@ async function loadServices() {
     grid.addEventListener("click", (e) => {
       const card = e.target.closest(".service");
       if (!card) return;
-      const s = services.find((x) => x.id == card.dataset.id);
-      document.getElementById("dIcon").className = `bi bi-${s.icon}`;
-      document.getElementById("dName").textContent = s.name;
+      const s = services[card.dataset.index];
+      const img = document.getElementById("dImg");
+      img.hidden =false;
+      img.src = encodeURI(s.image);
+      img.alt = s.name;
+       document.getElementById("dName").textContent = s.name;
       document.getElementById("dTitle").textContent = s.title;
       document.getElementById("dDesc").textContent = s.description;
       dialog.showModal();
