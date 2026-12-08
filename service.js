@@ -41,7 +41,7 @@ async function loadService() {
       </div>`;
 
     
-    moreGrid.innerHTML = services.filter(x => x.id != id).slice(0, 15).map(o => `
+    moreGrid.innerHTML = services.filter(x => x.id != id).slice(0, 19).map(o => `
       <a class="service" href="service.html?id=${o.id}">
         <div class="service__img"><img src="${encodeURI(o.image)}" alt="${o.name}" loading="lazy"></div>
         <span>${o.short || o.name}</span>
