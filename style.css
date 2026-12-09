@@ -23,6 +23,11 @@ body {
   background: #fff;
   line-height: 1.6;
   overflow-x: hidden;
+  
+}
+body::selection{
+  color: var(--orange);
+  background-color: var(--orange-soft);
 }
 img {
   max-width: 100%;
@@ -307,6 +312,9 @@ h2 {
   letter-spacing: -0.02em;
   line-height: 1.2;
 }
+ p{
+  color: var(--muted);
+ }
 .sub {
   color: var(--muted);
   max-width: 560px;
