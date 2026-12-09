@@ -16,6 +16,7 @@ async function loadService() {
         return;
     }
      document.title = `${s.name} - Dretriever`;
+     document.getElementById('breadcrumb-service-name').textContent = s.name;
 
     details.innerHTML = `
       <div class="detail__grid">
