@@ -108,7 +108,7 @@ ul {
   display: none;
 }
 .navbar-toggle:checked + .navbar-burger .bi-x-lg {
-  display: block;
+  display: inline-block;
 }
 .navbar-toggle:focus-visible + .navbar-burger {
   outline: 2px solid var(--orange);

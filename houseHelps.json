@@ -1,6 +1,6 @@
 [
   {
-    "id": 1,
+    "slug": "Hourly-bookings",
     "name": "Hourly bookings",
     "title": "Book for up to 3 hours, pick your time.",
     "image": "./assests/images/watch.webp",
@@ -26,7 +26,7 @@
 "Specialised single-purpose bookings like Car Surface Cleaning or Plant Care (book those as their own services)"]
   },
   {
-    "id": 2,
+    "slug": "Bathroom-Cleaning",
     "name": "Bathroom Cleaning",
     "title": "",
     "image": "./assests/images/bathroom.webp",
@@ -45,7 +45,7 @@
   "Shifting or relocating heavy items in bathroom"]
     },
     {
-      "id": 3,
+      "slug": "Fridge-Cleaning",
       "name": "Fridge Cleaning",
       "title": "",
       "image": "./assests/images/frige.webp",
@@ -65,7 +65,7 @@
 "Organising food by diet, expiry system, or labelling"]
     },
     {
-      "id": 4,
+      "slug": "Packing-Unpacking",
       "name": "Packing or Unpacking",
       "title": "",
       "image": "./assests/images/packing.webp",
@@ -87,7 +87,7 @@
 "Transporting items outside your home"]
     },
     {
-      "id": 5,
+      "slug": "Utensils",
       "name": "Utensils",
       "title": "We'll do the dishes.",
       "image": "./assests/images/utensils.webp",
@@ -99,7 +99,7 @@
 "Specialist scrub of burnt or heavily stained utensils"]
     },
     {
-      "id": 6,
+      "slug": "Kitchen-Prep",
       "name": "Kitchen Prep",
       "title": "",
       "image": "./assests/images/kichen.webp",
@@ -117,7 +117,7 @@
 "Arranging food inside refrigerator or kitchen storage"]
     },
     {
-      "id": 7,
+      "slug": "Dusting-Wiping",
       "name": "Dusting & Wiping",
       "title": "",
       "image": "./assests/images/dusting.webp",
@@ -133,7 +133,7 @@
 "Moving heavy furniture or appliances"]
     },
     {
-      "id": 8,
+      "slug": "Sweeping-Mopping",
       "name": "Sweeping & Mopping",
       "title": "",
       "image": "./assests/images/sweeping.webp",
@@ -146,7 +146,7 @@
 "Vacuum cleaning of carpets or rugs"]
     },
     {
-      "id": 9,
+      "slug": "Pre-Party-Express-Clean",
       "name": "Pre-Party Express Clean",
       "title": "",
       "image": "./assests/images/pre-party.webp",
@@ -161,7 +161,7 @@
 "Tasks outside the defined package scope and work beyond the booked time"]
     },
     {
-      "id": 10,
+      "slug": "After-Party-Express-Clean",
       "name": "After-Party Express Clean",
       "title": "",
       "image": "./assests/images/after-party.webp",
@@ -177,7 +177,7 @@
 "Tasks outside the defined package scope and work beyond the booked time"]
     },
     {
-      "id": 11,
+      "slug": "Ironing-Folding",
       "name": "Ironing & Folding",
       "title": "Wrinkles? Not on our watch.",
       "image": "./assests/images/ironing.webp",
@@ -193,7 +193,7 @@
 "Dirty clothes will not be pressed"]
     },
     {
-      "id": 12,
+      "slug": "Window-Cleaning",
       "name": "Window Cleaning",
       "title": "Clear glass. Clean views. Flawless finish. Every single time.",
       "image": "./assests/images/window.webp",
@@ -207,7 +207,7 @@
 "Deep scrubbing of tracks or grooves"]
     },
     {
-      "id": 13,
+      "slug":"Laundry",
       "name": "Laundry",
       "title": "",
       "image": "./assests/images/laundary.webp",
@@ -221,7 +221,7 @@
 "Washing machine cleaning or repair"]
     },
     {
-      "id": 14,
+      "slug": "Kitchen-Cleaning",
       "name": "Kitchen Cleaning",
       "title": "",
       "image": "./assests/images/kitchen cleaning.webp",
@@ -237,7 +237,7 @@
 "Cleaning interiors of appliances such as chimneys, microwaves, refrigerators, ovens, or air fryers"]
     },
     {
-      "id": 15,
+      "slug": "Balcony-Cleaning",
       "name": "Balcony Cleaning",
       "title": "",
       "image": "./assests/images/balcony.webp",
@@ -251,7 +251,7 @@
 "Moving heavy furniture or large plant pots"]
     },
     {
-      "id": 16,
+      "slug": "Fan-Cleaning",
       "name": "Fan Cleaning",
       "title": "Done right. Handled safely. Cleaned thoroughly.",
       "image": "./assests/images/fan.webp",
@@ -266,7 +266,7 @@
 "Moving heavy furniture to reach the fan"]
     },
     {
-      "id": 17,
+      "slug": "Kitchen-Cabinet-Cleaning",
       "name": "Kitchen Cabinet Cleaning",
       "title": "Cabinet refresh. Your kitchen cabinets, thoroughly cleaned.",
       "image": "./assests/images/cabinate.webp",
@@ -281,7 +281,7 @@
 "Cement and rust stains"]
     },
     {
-      "id": 18,
+      "slug": "Plant-Care",
       "name": "Plant Care",
       "title": "",
       "image": "./assests/images/plant care.webp",
@@ -302,7 +302,7 @@
 "Decisions on plant treatment"]
         },
         {
-          "id": 19,
+          "slug": "Car-Surface-Cleaning",
           "name": "Car Surface Cleaning",
           "title": "",
           "image": "./assests/images/car.webp",
@@ -321,7 +321,7 @@
 "Scratch removal, denting, painting, or similar bodywork"]
           },
           {
-            "id": 20,
+            "slug": "Complete-Wardrobe-Cleaning",
             "name": "Complete Wardrobe Cleaning",
             "title": "Clean wardrobes. Perfect wardrobes for everyday use.",
             "image": "./assests/images/wardrobe.webp",

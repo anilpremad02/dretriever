@@ -8,11 +8,11 @@ async function loadServices() {
     const services = await res.json();
 
     grid.innerHTML = services.map(s => `
-      <a class="service" href="service.html?id=${s.id}">
+      <a class="service" href="service.html?services=${s.slug}">
         <div class="service__img">
           <img src="${encodeURI(s.image)}" alt="${s.name}" loading="lazy">
         </div>
-        <span>${s.short || s.name}</span>
+        <span>${ s.name}</span>
       </a>`).join('');
   } catch (err) {
     grid.innerHTML = '<p>Could not load services. Open the site with Live Server (not by double-clicking the file).</p>';
@@ -48,4 +48,7 @@ document.getElementById('contactForm').addEventListener('submit', e => {
   document.getElementById('formMsg').textContent = 'Thanks! Our team will contact you shortly.';
   e.target.reset();
 });
+
+document.querySelectorAll('.navbar-panel a').forEach(a =>
+  a.addEventListener("click", () => (document.getElementById('navToggle').checked = false)));
 

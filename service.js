@@ -1,4 +1,4 @@
-const id = new URLSearchParams(location.search).get('id');
+const slug = new URLSearchParams(location.search).get('services');
 const details = document.getElementById("details");
 const moreGrid = document.getElementById("moreGrid");
 
@@ -10,7 +10,7 @@ async function loadService() {
     if (!res.ok) throw new Error(res.status);
     const services = await res.json();
 
-    const s = services.find(x => x.id == id);
+    const s = services.find(x => x.slug == slug);
     if (!s){
         details.innerHTML = '<h2>Service  not found</h2><p class="sub">pick the service from <a href="index.html#services" class="link-cta">Service List</a>.</p>';
         return;
@@ -41,10 +41,10 @@ async function loadService() {
       </div>`;
 
     
-    moreGrid.innerHTML = services.filter(x => x.id != id).slice(0, 20).map(p => `
-      <a class="service" href="service.html?id=${p.id}">
+    moreGrid.innerHTML = services.filter(x => x.slug != slug).slice(0, 20).map(p => `
+      <a class="service" href="service.html?services=${p.slug}">
         <div class="service__img"><img src="${encodeURI(p.image)}" alt="${p.name}" loading="lazy"></div>
-        <span>${p.short || p.name}</span>
+        <span>${p.name}</span>
       </a>`).join('');
  
 }
